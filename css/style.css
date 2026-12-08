@@ -1156,3 +1156,66 @@ h3 {
           min-height: 680px;
      }
 }
+
+/** integritet **/
+.policy {
+     max-width: 800px;
+}
+
+.policy h3 {
+     margin-top: 28px;
+     font-size: 24px;
+     font-weight: 600;
+}
+
+.policy p,
+.policy li {
+     margin-bottom: 10px;
+     font-size: 16px;
+     line-height: 26px;
+     font-weight: 400;
+}
+
+.policy ul {
+     padding-left: 20px;
+}
+
+.policy li {
+     list-style: disc;
+}
+
+.policy strong {
+     font-weight: 500;
+     color: var(--ink);
+}
+
+.policy a,
+.copyright .policy_link,
+.form_privacy a {
+     text-decoration: underline !important;
+}
+
+.policy .policy_date {
+     margin-top: 28px;
+     font-size: 14px;
+}
+
+.copyright .policy_link {
+     display: inline-block;
+     margin-left: 12px;
+     font-size: 16px;
+}
+
+.form_privacy {
+     margin-top: 10px;
+     font-size: 14px;
+     font-weight: 400;
+}
+
+.book_now .form_privacy {
+     text-align: center;
+}
+
+.book_now .form_privacy a {
+     color: #fff;
+}

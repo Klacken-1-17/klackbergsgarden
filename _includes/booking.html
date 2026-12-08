@@ -1,4 +1,4 @@
-<div class="book_room">
+<div class="book_room" id="boka">
     <h1>Boka rum online</h1>
     <form action="{{ site.form_endpoint }}" method="POST" class="book_now" data-form="booking" data-next="{{ site.baseurl }}/tack/">
       <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
@@ -31,9 +31,9 @@
                   <span>Rumstyp</span>
                   <select name="rumstyp" class="online_book" required>
                      <option value="" disabled selected>Välj rumstyp</option>
-                     <option value="Enkelrum">Enkelrum 800kr/natt</option>
-                     <option value="Tvåbäddsrum">Tvåbäddsrum 1000kr/natt</option>
-                     <option value="Familjerum">Familjerum 1400kr/natt</option>
+                     {% for room in site.data.rooms %}
+                     <option value="{{ room.name }}">{{ room.name }} {{ room.price }} kr/natt</option>
+                     {% endfor %}
                   </select>
                </div>
             </div>

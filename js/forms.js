@@ -30,6 +30,29 @@
     to.addEventListener('change', update);
   }
 
+  // "Boka"-knapparna på rumskorten väljer rumstyp i bokningsformuläret.
+  var booking = document.querySelector('form[data-form="booking"]');
+
+  function chooseRoom(room) {
+    var options = booking.elements.rumstyp.options;
+    for (var i = 0; i < options.length; i++) {
+      if (options[i].value === room) booking.elements.rumstyp.selectedIndex = i;
+    }
+  }
+
+  if (booking) {
+    var wanted = new URLSearchParams(window.location.search).get('rum');
+    if (wanted) chooseRoom(wanted);
+    Array.prototype.forEach.call(document.querySelectorAll('[data-room]'), function (link) {
+      link.addEventListener('click', function (event) {
+        event.preventDefault();
+        chooseRoom(link.getAttribute('data-room'));
+        document.getElementById('boka').scrollIntoView({ behavior: 'smooth' });
+        booking.elements.namn.focus({ preventScroll: true });
+      });
+    });
+  }
+
   Array.prototype.forEach.call(document.querySelectorAll('form[data-form]'), function (form) {
     checkDates(form);
     form.addEventListener('submit', function (event) {

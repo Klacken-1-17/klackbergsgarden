@@ -1,0 +1,13 @@
+# Finns i alla rum. Ikoner: https://fontawesome.com/v4/icons/
+- text: Rökfria rum
+  icon: ban
+- text: Egen dusch & WC
+  icon: shower
+- text: Gratis WiFi
+  icon: wifi
+- text: Bra frukost
+  icon: coffee
+- text: Kostnadsfri parkering
+  icon: car
+- text: Husdjursvänligt (ange vid bokning)
+  icon: paw

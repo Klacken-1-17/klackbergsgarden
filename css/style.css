@@ -583,12 +583,82 @@ button {
      margin: auto;
 }
 
-#serv_hover:hover.room {
-     cursor: pointer;
+.our_room .room:hover {
      box-shadow: 0px 0px 30px rgba(38, 35, 31, 0.15);
      transition: ease-in all 0.5s;
 }
 
+
+.room_cards > div {
+     display: flex;
+}
+
+.our_room .room {
+     display: flex;
+     flex-direction: column;
+     width: 100%;
+}
+
+.our_room .room .bed_room {
+     display: flex;
+     flex-direction: column;
+     flex: 1 0 auto;
+}
+
+.our_room .room .bed_room h3 {
+     margin: 0 auto;
+     line-height: 30px;
+     padding-bottom: 5px;
+}
+
+.room_price {
+     margin-bottom: 10px;
+}
+
+.room_price strong {
+     color: var(--brick);
+     font-size: 22px;
+     font-weight: 600;
+}
+
+.amenities {
+     align-self: center;
+     margin-top: 15px;
+     text-align: left;
+}
+
+.amenities li {
+     padding: 3px 0;
+}
+
+.amenities .fa {
+     width: 28px;
+     color: var(--green);
+     font-size: 16px;
+}
+
+.room_btn {
+     align-self: center;
+     margin-top: auto;
+     padding: 10px 28px;
+     border-radius: 50px;
+     background-color: var(--brick);
+     color: #fff;
+     font-size: 16px;
+     font-weight: 500;
+}
+
+.room_btn:hover,
+.room_btn:focus {
+     background-color: var(--brick-dark);
+     color: #fff;
+}
+
+/* Luft ovanför knappen */
+.room_cards .amenities,
+.room_cards .bed_room p:nth-last-child(2) {
+     margin-bottom: 22px;
+}
 
 /** end our_room section **/
 

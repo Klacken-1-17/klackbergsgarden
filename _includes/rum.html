@@ -8,41 +8,7 @@
              </div>
           </div>
        </div>
-       <div class="row">
-          <div class="col-md-4 col-sm-6">
-             <div id="serv_hover"  class="room">
-                <div class="room_img">
-                   <figure><img src="{{ site.baseurl }}/images/1bedroom.jpg" alt="Enkelrum med säng, nattduksbord och läslampa"/></figure>
-                </div>
-                <div class="bed_room">
-                   <h3>Enkelrum</h3>
-                   <p>Ett bekvämt enkelrum för dig som reser själv.</p>
-                </div>
-             </div>
-          </div>
-          <div class="col-md-4 col-sm-6">
-             <div id="serv_hover"  class="room">
-                <div class="room_img">
-                   <figure><img src="{{ site.baseurl }}/images/2bedroom.png" alt="Tvåbäddsrum med två separata sängar och skrivbord"/></figure>
-                </div>
-                <div class="bed_room">
-                   <h3>Tvåbäddsrum</h3>
-                   <p>Ett tvåbäddsrum med separata sängar, perfekt för vänner eller kollegor.</p>
-                </div>
-             </div>
-          </div>
-          <div class="col-md-4 col-sm-6">
-             <div id="serv_hover"  class="room">
-                <div class="room_img">
-                   <figure><img src="{{ site.baseurl }}/images/familjerum.jpg" alt="Familjerum med våningssäng, dubbelsäng och matbord"/></figure>
-                </div>
-                <div class="bed_room">
-                   <h3>Familjerum</h3>
-                   <p>Familjevänligt boende med utrymme för både vuxna och barn.</p>
-                </div>
-             </div>
-          </div>
-       </div>
+       {% include room_cards.html %}
     </div>
  </div>
  <!-- end our_room -->

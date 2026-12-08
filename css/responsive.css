@@ -237,3 +237,28 @@
         min-height: 680px;
     }
 }
+
+@media (max-width: 991px) {
+    .nav_book {
+        margin-left: 16px;
+        padding: 7px 16px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 767px) {
+    .navigation.navbar {
+        display: flex !important;
+        flex-wrap: nowrap;
+    }
+    .nav_book {
+        order: 0;
+        margin: 0 12px 0 0;
+    }
+    .navigation.navbar-dark .navbar-toggler {
+        order: 1;
+    }
+    .header .row > .logo_section {
+        padding-right: 0;
+    }
+}

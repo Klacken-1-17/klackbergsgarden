@@ -1103,3 +1103,22 @@ line-height: 35px;
           object-fit: cover;
      }
 }
+
+/** Boka-knappen i sidhuvudet **/
+.nav_book {
+     order: 1;
+     margin-left: 30px;
+     padding: 9px 24px;
+     border-radius: 50px;
+     background-color: var(--brick);
+     color: #fff;
+     font-size: 16px;
+     line-height: 22px;
+     font-weight: 500;
+}
+
+.nav_book:hover,
+.nav_book:focus {
+     background-color: var(--brick-dark);
+     color: #fff;
+}

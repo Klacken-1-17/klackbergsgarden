@@ -30,7 +30,7 @@
     to.addEventListener('change', update);
   }
 
-  // "Boka"-knapparna på rumskorten väljer rumstyp i bokningsformuläret.
+  // "Boka"-knapparna går till bokningsformuläret. De på rumskorten väljer också rumstyp.
   var booking = document.querySelector('form[data-form="booking"]');
 
   function chooseRoom(room) {
@@ -43,10 +43,10 @@
   if (booking) {
     var wanted = new URLSearchParams(window.location.search).get('rum');
     if (wanted) chooseRoom(wanted);
-    Array.prototype.forEach.call(document.querySelectorAll('[data-room]'), function (link) {
+    Array.prototype.forEach.call(document.querySelectorAll('[data-room], [data-book]'), function (link) {
       link.addEventListener('click', function (event) {
         event.preventDefault();
-        chooseRoom(link.getAttribute('data-room'));
+        if (link.hasAttribute('data-room')) chooseRoom(link.getAttribute('data-room'));
         document.getElementById('boka').scrollIntoView({ behavior: 'smooth' });
         booking.elements.namn.focus({ preventScroll: true });
       });

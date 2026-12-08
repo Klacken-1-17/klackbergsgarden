@@ -9,7 +9,7 @@ permalink: pretty
 season: winter  # winter or summer - the images are in the images/winter or images/summer folder
 
 # Google Apps Script web app URL that receives the forms (see google-apps-script/README.md)
-form_endpoint: "https://script.google.com/macros/s/AKfycbyrtgF3KaHg-k9jXoObjfhyPkv8tgexq-to-OWossI4BEqZRUL5hwvy0HR1125l3O6o/exec"
+form_endpoint: "https://script.google.com/macros/s/AKfycbzpCikRISVIa63grvICLLUlGsOX6EOpwqh0ajCSsoig2bPc5zZ3jXcSCTDMr84TmJbP/exec"
 
 # Build settings
 markdown: kramdown

@@ -4,32 +4,32 @@
       <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
       <div class="row">
           <div class="col-md-12">
-             <input type="text" name="namn" maxlength="200" class="online_book" placeholder="Namn" required>
-          </div>
-          <div class="col-md-12">  
-             <input type="email" name="epost" maxlength="200" class="online_book" placeholder="Epost" required>
+             <input type="text" name="namn" maxlength="200" class="online_book" placeholder="Namn" aria-label="Namn" autocomplete="name" required>
           </div>
           <div class="col-md-12">
-            <div class="row">
-               <div class="col">
-                  <span>Incheckning</span>
-                  <input type="date" name="incheckning" required>
+             <input type="email" name="epost" maxlength="200" class="online_book" placeholder="Epost" aria-label="Epost" autocomplete="email" required>
+          </div>
+          <div class="col-md-12">
+            <div class="form-row book_dates">
+               <div class="col-6">
+                  <label for="incheckning">Incheckning</label>
+                  <input type="date" id="incheckning" name="incheckning" class="online_book" required>
                </div>
-               <div class="col">
-                  <span>Utcheckning</span>
-                  <input type="date" name="utcheckning" required>
+               <div class="col-6">
+                  <label for="utcheckning">Utcheckning</label>
+                  <input type="date" id="utcheckning" name="utcheckning" class="online_book" required>
                </div>
             </div>
           </div>
           <div class="col-md-12">
-            <div class="row">
-               <div class="col">
-                  <span>Antal gäster</span>
-                  <input type="number" name="gaster" min="1" max="999" class="online_book" placeholder="Antal gäster" value="1" required>
+            <div class="form-row">
+               <div class="col-3">
+                  <label for="gaster">Gäster</label>
+                  <input type="number" id="gaster" name="gaster" min="1" max="999" class="online_book" value="1" required>
                </div>
-               <div class="col">
-                  <span>Rumstyp</span>
-                  <select name="rumstyp" class="online_book" required>
+               <div class="col-9">
+                  <label for="rumstyp">Rumstyp</label>
+                  <select id="rumstyp" name="rumstyp" class="online_book" required>
                      <option value="" disabled selected>Välj rumstyp</option>
                      {% for room in site.data.rooms %}
                      <option value="{{ room.name }}">{{ room.name }} {{ room.price }} kr/natt</option>
@@ -39,7 +39,7 @@
             </div>
           </div>
           <div class="col-md-12">
-             <textarea placeholder="Specialönskemål (valfritt)" class="online_book" name="meddelande" maxlength="5000" rows="5"></textarea>
+             <textarea placeholder="Specialönskemål (valfritt)" aria-label="Specialönskemål (valfritt)" class="online_book" name="meddelande" maxlength="5000"></textarea>
           </div>
           <div class="col-md-12">
              <div class="form_status" role="status"></div>

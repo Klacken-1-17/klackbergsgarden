@@ -213,7 +213,7 @@
         margin: 0;
     }
     .carousel-item img {
-        min-height: 700px;
+        min-height: 780px;
     }
     .carousel-indicators {
         display: none;
@@ -261,3 +261,25 @@
         padding-right: 0;
     }
 }
+
+/* Bokningsformuläret på små skärmar */
+@media (max-width: 1199px) {
+    .book_room {
+        padding: 24px 20px;
+    }
+    .book_now .online_book {
+        padding: 0 8px;
+    }
+    .book_now textarea.online_book {
+        padding-top: 11px;
+    }
+}
+
+/* Datumfälten under varandra när de annars blir för smala */
+@media (max-width: 479px), (min-width: 768px) and (max-width: 991px) {
+    .book_dates > div {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+

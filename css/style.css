@@ -941,8 +941,3 @@ line-height: 35px;
 .inner_page .blog {
      margin-top: 90px;
 }
-
-.read_more.collapsed .when_open,
-.read_more:not(.collapsed) .when_closed {
-     display: none;
-}

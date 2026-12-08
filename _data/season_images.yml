@@ -1,0 +1,11 @@
+# Alt texts for the images in images/winter and images/summer
+winter:
+  banner1: Klackbergsgårdens reception en vinterkväll med upplyst julgran
+  banner2: Klackbergsgårdens röda byggnader i kvällsljus
+  banner3: Skidspår i snöig skog med vägvisare mot Nordansjö och Norberg
+  hero: Längdskidor på ett snötäckt fält i solnedgång
+summer:
+  banner1: Klackbergsgårdens röda hotellbyggnad och gräsmatta en sommardag
+  banner2: Klackbergsgårdens reception med blommande krukor
+  banner3: Klackbergsgårdens röda byggnader med gula blommor i förgrunden
+  hero: Moln som speglas i en stilla sjö

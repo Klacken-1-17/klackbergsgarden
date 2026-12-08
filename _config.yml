@@ -1,5 +1,6 @@
 # Site settings
 title: Klackbergsgården
+lang: sv_SE
 description: En oas i Bergslagens hjärta
 url: https://klackbergsgarden.se # the base hostname & protocol, e.g. http://example.com
 baseurl: "" # remove the subpath

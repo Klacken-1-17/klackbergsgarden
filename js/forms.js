@@ -16,10 +16,16 @@
     var from = form.elements.incheckning;
     var to = form.elements.utcheckning;
     if (!from || !to) return;
+    // sv-SE ger formatet ÅÅÅÅ-MM-DD, samma som datumfälten använder.
+    from.min = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Stockholm' });
     function update() {
+      var day = new Date((from.value || from.min) + 'T00:00:00Z');
+      day.setUTCDate(day.getUTCDate() + 1);
+      to.min = isNaN(day) ? '' : day.toISOString().slice(0, 10);
       var bad = from.value && to.value && to.value <= from.value;
       to.setCustomValidity(bad ? 'Utcheckning måste vara efter incheckning.' : '');
     }
+    update();
     from.addEventListener('change', update);
     to.addEventListener('change', update);
   }

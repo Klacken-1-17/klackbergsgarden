@@ -1,0 +1,21 @@
+<form id="request" action="{{ site.form_endpoint }}" method="POST" class="main_form" data-form="contact">
+   <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+   <div class="row">
+      <div class="col-md-12">
+         <input class="contactus" placeholder="Namn" type="text" name="namn" maxlength="200" required>
+      </div>
+      <div class="col-md-12">
+         <input class="contactus" placeholder="Email" type="email" name="epost" maxlength="200" required>
+      </div>
+      <div class="col-md-12">
+         <input class="contactus" placeholder="Telefonnummer" type="tel" name="telefon" maxlength="200">
+      </div>
+      <div class="col-md-12">
+         <textarea class="textarea" placeholder="Meddelande" name="meddelande" maxlength="5000" required></textarea>
+      </div>
+      <div class="col-md-12">
+         <div class="form_status" role="status"></div>
+         <button class="send_btn">Skicka</button>
+      </div>
+   </div>
+</form>

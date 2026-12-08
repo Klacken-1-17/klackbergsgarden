@@ -9,25 +9,7 @@
        </div>
        <div class="row">
           <div class="col-md-6">
-             <form id="request" action="https://formspree.io/f/{{ site.formspree_contact_form_id }}" method="POST" class="main_form">
-                <div class="row">
-                   <div class="col-md-12 ">
-                      <input class="contactus" placeholder="Namn" type="text" name="Name"> 
-                   </div>
-                   <div class="col-md-12">
-                      <input class="contactus" placeholder="Email" type="email" name="Email"> 
-                   </div>
-                   <div class="col-md-12">
-                      <input class="contactus" placeholder="Telefonnummer" type="tel" name="Phone Number">                          
-                   </div>
-                   <div class="col-md-12">
-                      <textarea class="textarea" placeholder="Meddelande" name="Message"></textarea>
-                   </div>
-                   <div class="col-md-12">
-                      <button class="send_btn">Skicka</button>
-                   </div>
-                </div>
-             </form>
+             {% include contact_form.html %}
           </div>
           <div class="col-md-6">
              <div class="map_main">

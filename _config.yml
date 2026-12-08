@@ -8,7 +8,8 @@ permalink: pretty
 # Season setting
 season: winter  # winter or summer - the images are in the images/winter or images/summer folder
 
-formsubmit_email: info@klackbergsgarden.se
+# Google Apps Script web app URL that receives the forms (see google-apps-script/README.md)
+form_endpoint: "https://script.google.com/macros/s/AKfycbyrtgF3KaHg-k9jXoObjfhyPkv8tgexq-to-OWossI4BEqZRUL5hwvy0HR1125l3O6o/exec"
 
 # Build settings
 markdown: kramdown
@@ -20,6 +21,7 @@ plugins:
 # Exclude from processing
 exclude:
   - Gemfile
+  - google-apps-script
   - Gemfile.lock
   - node_modules
   - vendor

@@ -11,9 +11,6 @@
     .book_room h1 {
         font-size: 28px;
     }
-    .carousel-indicators {
-        bottom: 17px;
-    }
     .about_img {
         margin-right: 0px;
     }
@@ -29,9 +26,6 @@
     .book_room h1 {
         font-size: 19px;
     }
-    .carousel-indicators {
-        bottom: 27px;
-    }
     .about_img {
         margin-right: 0px;
     }
@@ -46,9 +40,6 @@
     }
     .carousel-item img {
         min-height: 570px;
-    }
-    .carousel-indicators {
-        bottom: 27px;
     }
     .about .titlepage {
         max-width: inherit;
@@ -175,5 +166,74 @@
     .navigation.navbar-dark .navbar-nav .nav-link.active {
         color: var(--peach);
         border-bottom-color: var(--peach);
+    }
+}
+
+@media (max-width: 767px) {
+    .header {
+        position: relative;
+        height: 76px;
+        padding: 0;
+    }
+    .header .row {
+        flex-wrap: nowrap;
+        align-items: center;
+        height: 76px;
+    }
+    .header .row > div {
+        position: static;
+        flex: 0 0 auto;
+        width: auto;
+        max-width: none;
+    }
+    .header .row > .logo_section {
+        flex: 1 1 0;
+        min-width: 0;
+    }
+    .header .logo {
+        float: none;
+        margin-right: 0 !important;
+        padding: 0;
+        text-align: left !important;
+    }
+    .navigation.navbar {
+        position: static;
+        float: none;
+        width: auto;
+        padding: 0 !important;
+    }
+    .navigation.navbar-dark .navbar-toggler {
+        float: none;
+        margin: 0;
+        padding: 5px 0;
+    }
+    .navigation .navbar-collapse {
+        top: 76px;
+        left: 0;
+        width: 100%;
+        margin: 0;
+    }
+    .carousel-item img {
+        min-height: 700px;
+    }
+    .carousel-indicators {
+        display: none;
+    }
+    .about_img figure img {
+        height: 320px;
+        object-fit: cover;
+    }
+}
+
+/* Bilden måste vara högre än bokningsformuläret som ligger ovanpå */
+@media (min-width: 768px) and (max-width: 991px) {
+    .carousel-item img {
+        min-height: 760px;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+    .carousel-item img {
+        min-height: 680px;
     }
 }

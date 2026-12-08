@@ -416,9 +416,10 @@ button {
 }
 
 .carousel-indicators {
-     right: inherit;
-     bottom: 53px;
-     margin-left: 9%;
+     right: 40px;
+     left: auto;
+     bottom: 20px;
+     margin: 0;
 }
 
 
@@ -493,9 +494,7 @@ button {
 .about .titlepage {
      text-align: left;
      padding-bottom: 0;
-     max-width: 443px;
      width: 100%;
-     float: right;
 }
 
 .about .titlepage h2 {
@@ -510,7 +509,6 @@ button {
 }
 
 .about_img {
-     margin-right: 40px;
      overflow: hidden;
 }
 
@@ -1033,4 +1031,75 @@ line-height: 35px;
 }
 .inner_page .blog {
      margin-top: 90px;
+}
+
+/** layout **/
+
+/* Sektioner med sandfärgad bakgrund ligger kant i kant */
+.back_re + .our_room,
+.our_room + .our_room,
+.our_room + .blog,
+.our_room + footer .footer {
+     margin-top: 0;
+}
+
+.our_room + .our_room {
+     padding-top: 0;
+}
+
+.our_room .titlepage p:first-child {
+     margin-top: 0;
+}
+
+.page_text {
+     padding-top: 60px;
+}
+
+.about .titlepage p:last-child {
+     padding-bottom: 0;
+}
+
+.carousel-item img {
+     object-fit: cover;
+}
+
+@media (min-width: 768px) {
+     /* Logotyp och meny på samma linje */
+     .header {
+          padding: 0;
+     }
+
+     .header .row {
+          height: 86px;
+          align-items: center;
+     }
+
+     .navigation.navbar {
+          padding: 0 !important;
+     }
+
+     .navbar-expand-md .navbar-nav {
+          padding-right: 0;
+     }
+
+     .navigation.navbar-dark .navbar-nav .nav-link {
+          padding: 33px 0 30px;
+     }
+
+     .navigation.navbar-dark .navbar-nav .nav-item:last-child .nav-link {
+          margin-right: 0;
+     }
+
+     /* Bilden beskärs till textens höjd */
+     .about_img {
+          position: relative;
+          height: 100%;
+          min-height: 440px;
+     }
+
+     .about_img figure img {
+          position: absolute;
+          height: 100%;
+          object-fit: cover;
+     }
 }

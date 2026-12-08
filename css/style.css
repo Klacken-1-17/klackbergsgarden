@@ -26,6 +26,20 @@
 @import url(jquery-ui.css);
 @import url(nice-select.css);
 
+/* Färger */
+:root {
+     --brick: #cc3300; /* logotypens röda */
+     --brick-dark: #a32900;
+     --peach: #f4a988; /* rött som går att läsa på grön bakgrund */
+     --green: #1f3329;
+     --green-clear: rgba(31, 51, 41, .88);
+     --cream: #faf6ef;
+     --sand: #f1e9dc;
+     --line: #ddd0bc;
+     --ink: #26231f;
+     --text: #57524b;
+}
+
 /*--------------------------------------------------------------------- skeleton ---------------------------------------------------------------------*/
 
 * {
@@ -41,7 +55,8 @@ html {
 }
 
 body {
-     color: #666666;
+     color: var(--text);
+     background-color: var(--cream);
      font-size: 14px;
      font-family: 'Poppins', sans-serif;
      line-height: 1.80857;
@@ -71,7 +86,7 @@ h6 {
      padding: 0 0 10px 0;
      font-weight: normal;
      line-height: normal;
-     color: #111111;
+     color: var(--ink);
      margin: 0
 }
 
@@ -268,21 +283,21 @@ button {
      line-height: 20px;
      font-weight: 500;
      text-transform: uppercase;
-     border-bottom: #fff solid 3px;
+     border-bottom: transparent solid 3px;
 }
 
 .navigation.navbar-dark .navbar-nav .nav-link:focus,
 .navigation.navbar-dark .navbar-nav .nav-link:hover {
-     color: #fe0000;
-     border-bottom: #fe0000 solid 3px;
+     color: var(--brick);
+     border-bottom: var(--brick) solid 3px;
 }
 
 .navigation.navbar-dark .navbar-nav .active>.nav-link,
 .navigation.navbar-dark .navbar-nav .nav-link.active,
 .navigation.navbar-dark .navbar-nav .nav-link.show,
 .navigation.navbar-dark .navbar-nav .show>.nav-link {
-     color: #fe0000;
-     border-bottom: #fe0000 solid 3px;
+     color: var(--brick);
+     border-bottom: var(--brick) solid 3px;
 }
 
 .navbar-expand-md .navbar-nav {
@@ -293,7 +308,7 @@ button {
      width: 100%;
      height: 86px;
      padding: 15px 0px 15px 0px;
-     background: #fff;
+     background: var(--cream);
 }
 
 
@@ -307,11 +322,11 @@ button {
      width: 20px;
      height: 20px;
      border-radius: 30px;
-     background: #000;
+     background: #fff;
 }
 
 .banner .carousel-indicators .active {
-     background-color: #fe0000;
+     background-color: var(--brick);
 }
 
 .booking_ocline {
@@ -322,9 +337,9 @@ button {
 }
 
 .book_room {
-     background-color: #000000c7;
+     background-color: var(--green-clear);
      padding: 30px 35px;
-     border-left: #ff0909 solid 5px;
+     border-left: var(--brick) solid 5px;
 }
 
 .book_room h1 {
@@ -356,6 +371,17 @@ button {
      position: relative;
 }
 
+.book_now .online_book::placeholder {
+     color: #ffffffcc;
+     opacity: 1;
+}
+
+/* Rumslistan fälls ut i webbläsarens egna färger */
+.book_now .online_book option {
+     color: #26231f;
+     background-color: #fff;
+}
+
 .date_cua {
      position: absolute;
      width: 29px;
@@ -366,7 +392,7 @@ button {
 }
 
 .book_btn {
-     background-color: #fe0000;
+     background-color: var(--brick);
      max-width: 189px;
      width: 100%;
      margin: 0 auto;
@@ -380,7 +406,7 @@ button {
 
 .book_btn:hover {
      background-color: #fff;
-     color: #fe0000;
+     color: var(--brick);
      transition: ease-in 0.5s;
 }
 
@@ -405,7 +431,7 @@ button {
 
 .titlepage h2 {
      font-size: 40px;
-     color: #121212;
+     color: var(--ink);
      line-height: 45px;
      font-weight: bold;
      text-transform: uppercase;
@@ -415,7 +441,7 @@ button {
 .titlepage h2::before {
      position: absolute;
      content: "";
-     background-color: #ff0909;
+     background-color: var(--brick);
      width: 20px;
      height: 4px;
      transform: rotate(-36deg);
@@ -424,7 +450,7 @@ button {
 .titlepage h2::after {
      position: absolute;
      content: "";
-     background-color: #ff0909;
+     background-color: var(--brick);
      width: 20px;
      height: 4px;
      transform: rotate(-36deg);
@@ -439,7 +465,7 @@ button {
 
 .read_more {
      font-size: 17px;
-     background-color: #121212;
+     background-color: var(--ink);
      color: #fff;
      padding: 8px 0px;
      width: 100%;
@@ -452,7 +478,7 @@ button {
 }
 
 .read_more:hover {
-     background: #fe0000;
+     background: var(--brick);
      color: #fff;
      transition: ease-in all 0.5s;
 }
@@ -460,7 +486,7 @@ button {
 /** about section **/
 
 .about {
-     background-color: #fff;
+     background-color: var(--cream);
      padding-top: 85px;
 }
 
@@ -505,7 +531,7 @@ button {
 /** our_room section **/
 
 .our_room {
-     background-color: #f4f5f7;
+     background-color: var(--sand);
      padding: 60px 0 30px 0;
      margin-top: 90px;
 }
@@ -515,7 +541,7 @@ button {
 }
 
 .our_room .titlepage p {
-     color: #121212;
+     color: var(--ink);
      font-size: 17px;
      margin-top: 20px;
 }
@@ -549,7 +575,7 @@ button {
 }
 
 .our_room .room .bed_room h3 {
-     color: #121212;
+     color: var(--ink);
      font-size: 25px;
      line-height: 20px;
      font-weight: 500;
@@ -559,7 +585,7 @@ button {
 
 #serv_hover:hover.room {
      cursor: pointer;
-     box-shadow: 0px 0px 30px rgba(255, 9, 9, 0.15);
+     box-shadow: 0px 0px 30px rgba(38, 35, 31, 0.15);
      transition: ease-in all 0.5s;
 }
 
@@ -653,7 +679,7 @@ button {
 }
 
 .blog .blog_box .blog_room h3 {
-     color: #121212;
+     color: var(--ink);
      font-size: 25px;
      line-height: 20px;
      font-weight: 500;
@@ -664,7 +690,7 @@ button {
 
 .blog .blog_box .blog_room span {
      font-size: 15px;
-     color: #ff0909;
+     color: var(--brick);
      font-weight: bold;
      margin-bottom: 10px;
      display: block;
@@ -682,40 +708,38 @@ button {
 /** contact section **/
 
 .contact {
-     background: #fff;
+     background: var(--cream);
      margin-top: 90px;
 }
 
 .main_form .contactus {
-     border: #fff solid 1px;
+     border: var(--line) solid 1px;
      padding: 0 15px;
      margin-bottom: 25px;
      width: 100%;
      height: 58px;
      background: #fff;
-     color: #000000;
+     color: var(--ink);
      font-size: 18px;
      font-weight: normal;
-     box-shadow: 2px 0px 6px rgba(255, 9, 9, 0.20);
 }
 
 .main_form .textarea {
-     border: #fff solid 1px;
+     border: var(--line) solid 1px;
      margin-bottom: 25px;
      width: 100%;
      background: #fff;
-     color: #000000;
+     color: var(--ink);
      font-size: 18px;
      font-weight: normal;
      padding: 12px 15px 0 15px;
-     box-shadow: 2px 0px 6px rgba(255, 9, 9, 0.20);
      height: 150px;
 }
 
 .main_form .send_btn {
      font-size: 22px;
      transition: ease-in all 0.5s;
-     background-color: #000000;
+     background-color: var(--brick);
      text-transform: uppercase;
      color: #fff;
      padding: 10px 0px;
@@ -728,13 +752,13 @@ button {
 }
 
 .main_form .send_btn:hover {
-     background-color: #ff0909;
+     background-color: var(--brick-dark);
      transition: ease-in all 0.5s;
      color: #fff;
 }
 
 #request *::placeholder {
-     color: #000000;
+     color: var(--text);
      opacity: 1;
 }
 
@@ -753,7 +777,7 @@ button {
 /** footer **/
 
 .footer {
-     background: #0f1521;
+     background: var(--green);
      margin-top: 90px;
      padding-top: 60px;
      text-align: center;
@@ -766,7 +790,7 @@ button {
      text-align: left;
      color: #fff;
      margin-bottom: 15px;
-     border-bottom: #ff0909 solid 3px;
+     border-bottom: var(--brick) solid 3px;
      padding-bottom: 3px;
      display: table;
 }
@@ -794,7 +818,7 @@ ul.link_menu li {
 }
 
 ul.link_menu li.active a {
-     color: #ff0909;
+     color: var(--peach);
 }
 
 ul.link_menu li a {
@@ -806,7 +830,7 @@ ul.link_menu li a {
 }
 
 ul.link_menu li a:hover {
-     color: #ff0909;
+     color: var(--peach);
 }
 
 .bottom_form {
@@ -844,7 +868,7 @@ ul.link_menu li a:hover {
      font-size: 17px;
      transition: ease-in all 0.5s;
      background-color: #fff;
-     color: #ff0909;
+     color: var(--brick);
      padding: 8px 0px;
      max-width: 147px;
      width: 100%;
@@ -854,7 +878,7 @@ ul.link_menu li a:hover {
 }
 
 .sub_btn:hover {
-     background-color: #ff0909;
+     background-color: var(--brick);
      transition: ease-in all 0.5s;
      color: #fff;
 }
@@ -881,24 +905,23 @@ ul.social_icon li a {
 }
 
 ul.social_icon li a:hover {
-     color: #ff0909;
+     color: var(--brick);
 }
 
 .copyright {
      margin-top: 60px;
      padding-bottom: 20px;
-     background-color: #fff;
-     border: #ff0909 solid 3px;
+     background-color: var(--cream);
+     border: var(--brick) solid 3px;
      border-right: inherit;
      border-left: inherit;
 }
 
 .copyright p {
-     color: #000;
+     color: var(--ink);
      font-size: 18px;
      line-height: 22px;
      text-align: center;
-     border-top: #a3aec6 solid 1px;
      padding-top: 25px;
      font-weight: normal;
 }
@@ -908,7 +931,7 @@ ul.social_icon li a:hover {
 }
 
 .copyright a:hover {
-     color: #ff0909;
+     color: var(--brick);
 }
 
 
@@ -917,7 +940,7 @@ ul.social_icon li a:hover {
 
 /**  inner page css **/
 .back_re {
-     background-color: #0f1521;
+     background-color: var(--green);
 }
 .back_re .title {
      text-align: center;

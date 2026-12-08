@@ -7,6 +7,7 @@
       <title>{{ page.title }}{% unless page.url == "/" %} | Klackbergsgården{% endunless %}</title>
 {% if page.noindex %}      <meta name="robots" content="noindex">
 {% endif %}      {% seo title=false %}
+{% if page.url == "/" %}{% include hotel_data.html %}{% endif %}
       <link rel="stylesheet" href="{{ site.baseurl }}/css/bootstrap.min.css">
       <link rel="stylesheet" href="{{ site.baseurl }}/css/style.css">
       <link rel="stylesheet" href="{{ site.baseurl }}/css/responsive.css">

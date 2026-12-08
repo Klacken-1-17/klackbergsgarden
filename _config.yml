@@ -18,11 +18,21 @@ theme: jekyll-theme-minimal
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Image shown when a page is shared, for example on Facebook
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      image: /images/summer/banner2.jpg
 
 # Exclude from processing
 exclude:
   - Gemfile
   - google-apps-script
+  - js/revolution
   - Gemfile.lock
   - node_modules
   - vendor

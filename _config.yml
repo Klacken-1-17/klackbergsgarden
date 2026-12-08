@@ -32,7 +32,6 @@ defaults:
 exclude:
   - Gemfile
   - google-apps-script
-  - js/revolution
   - Gemfile.lock
   - node_modules
   - vendor

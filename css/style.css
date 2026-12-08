@@ -1219,3 +1219,17 @@ h3 {
 .book_now .form_privacy a {
      color: #fff;
 }
+
+/** sidan finns inte **/
+.not_found {
+     text-align: center;
+}
+
+.not_found .room_btn {
+     display: inline-block;
+     margin: 28px 0;
+}
+
+.not_found p a {
+     text-decoration: underline !important;
+}

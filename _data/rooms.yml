@@ -7,7 +7,7 @@
   text: Ett bekvämt enkelrum för dig som reser själv.
 - name: Tvåbäddsrum
   price: 1000
-  image: 2bedroom.png
+  image: tvabaddsrum.jpg
   alt: Tvåbäddsrum med två separata sängar och skrivbord
   text: Ett tvåbäddsrum med separata sängar, perfekt för vänner eller kollegor.
 - name: Familjerum

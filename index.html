@@ -12,15 +12,15 @@ description: "Hotell strax utanför Norberg i Bergslagen, vid sjön Noren och Kl
       </ol>
       <div class="carousel-inner">
          <div class="carousel-item active">
-            <img class="first-slide" src="{{ site.baseurl }}/images/{{ site.season }}/banner1.jpg" alt="{{ site.data.season_images[site.season].banner1 }}">
+            <img fetchpriority="high" class="first-slide" src="{{ site.baseurl }}/images/{{ site.season }}/banner1.jpg" alt="{{ site.data.season_images[site.season].banner1 }}">
             <div class="container">
             </div>
          </div>
          <div class="carousel-item">
-            <img class="second-slide" src="{{ site.baseurl }}/images/{{ site.season }}/banner2.jpg" alt="{{ site.data.season_images[site.season].banner2 }}">
+            <img fetchpriority="low" class="second-slide" src="{{ site.baseurl }}/images/{{ site.season }}/banner2.jpg" alt="{{ site.data.season_images[site.season].banner2 }}">
          </div>
          <div class="carousel-item">
-            <img class="third-slide" src="{{ site.baseurl }}/images/{{ site.season }}/banner3.jpg" alt="{{ site.data.season_images[site.season].banner3 }}">
+            <img fetchpriority="low" class="third-slide" src="{{ site.baseurl }}/images/{{ site.season }}/banner3.jpg" alt="{{ site.data.season_images[site.season].banner3 }}">
          </div>
       </div>
       <a class="carousel-control-prev" href="#myCarousel" role="button" data-slide="prev">
@@ -56,7 +56,7 @@ description: "Hotell strax utanför Norberg i Bergslagen, vid sjön Noren och Kl
          </div>
          <div class="col-md-7">
             <div class="about_img">
-               <figure><img src="{{ site.baseurl }}/images/{{ site.season }}/hero.jpg" alt="{{ site.data.season_images[site.season].hero }}"/></figure>
+               <figure><img loading="lazy" src="{{ site.baseurl }}/images/{{ site.season }}/hero.jpg" alt="{{ site.data.season_images[site.season].hero }}"/></figure>
             </div>
          </div>
       </div>
